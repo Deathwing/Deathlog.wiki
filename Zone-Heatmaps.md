@@ -1,0 +1,131 @@
+# Overview
+
+> **Note:** The heatmaps on this page are from the 2023 dataset and have not yet been regenerated.
+
+This page shows heatmaps for each of the zones in Classic WoW. Note that there aren't many recorded deaths in the higher-level zones (contribute to the database if you can!); those will be updated as the database matures. Also shown are the top 10 creatures by kill count, some basic death statistics for classes in that zone, and the probability density functions for each class's deaths in that zone (fitted to lognormal distributions).
+
+## Kalimdor
+[[https://raw.githubusercontent.com/Deathwing/Deathlog/master/git_images/kalimdor.png|alt=octocat]]
+Currently, unlabeled deaths imply either drowning or falling. Not sure why, but most drowning/falling deaths record Kalimdor or Easternkingdoms as their map_id.
+
+### Ashenvale
+[[https://raw.githubusercontent.com/Deathwing/Deathlog/master/git_images/Ashenvale.png|alt=octocat]]
+
+### Desolace
+[[https://raw.githubusercontent.com/Deathwing/Deathlog/master/git_images/Desolace.png|alt=octocat]]
+
+### The Barrens
+[[https://raw.githubusercontent.com/Deathwing/Deathlog/master/git_images/TheBarrens.png|alt=octocat]]
+
+### Azshara
+[[https://raw.githubusercontent.com/Deathwing/Deathlog/master/git_images/Azshara.png|alt=octocat]]
+
+### Darkshore
+[[https://raw.githubusercontent.com/Deathwing/Deathlog/master/git_images/Darkshore.png|alt=octocat]]
+
+### Feralas
+[[https://raw.githubusercontent.com/Deathwing/Deathlog/master/git_images/Feralas.png|alt=octocat]]
+
+### Stonetalon Mountains
+[[https://raw.githubusercontent.com/Deathwing/Deathlog/master/git_images/StonetalonMountains.png|alt=octocat]]
+
+### Tanaris
+[[https://raw.githubusercontent.com/Deathwing/Deathlog/master/git_images/Tanaris.png|alt=octocat]]
+
+### Thousand Needles
+[[https://raw.githubusercontent.com/Deathwing/Deathlog/master/git_images/ThousandNeedles.png|alt=octocat]]
+
+### Winterspring
+[[https://raw.githubusercontent.com/Deathwing/Deathlog/master/git_images/Winterspring.png|alt=octocat]]
+
+### Felwood
+[[https://raw.githubusercontent.com/Deathwing/Deathlog/master/git_images/Felwood.png|alt=octocat]]
+
+### Silithus
+[[https://raw.githubusercontent.com/Deathwing/Deathlog/master/git_images/Silithus.png|alt=octocat]]
+
+### Un'Goro Crater
+[[https://raw.githubusercontent.com/Deathwing/Deathlog/master/git_images/Ungoro.png|alt=octocat]]
+:t-rex: 
+
+### Teldrassil
+[[https://raw.githubusercontent.com/Deathwing/Deathlog/master/git_images/Teldrassil.png|alt=octocat]]
+
+### Durotar
+[[https://raw.githubusercontent.com/Deathwing/Deathlog/master/git_images/Durotar.png|alt=octocat]]
+
+### Mulgore
+[[https://raw.githubusercontent.com/Deathwing/Deathlog/master/git_images/Mulgore.png|alt=octocat]]
+
+## Eastern Kingdom
+[[https://raw.githubusercontent.com/Deathwing/Deathlog/master/git_images/EasternKingdoms.png|alt=octocat]]
+
+### Alterac Mountains
+[[https://raw.githubusercontent.com/Deathwing/Deathlog/master/git_images/Alterac.png|alt=octocat]]
+
+### Stranglethorn Vale
+[[https://raw.githubusercontent.com/Deathwing/Deathlog/master/git_images/Stranglethorn.png|alt=octocat]]
+Notice all of the booty bay guard kills from griefing
+
+### Hillsbrad Foothills
+[[https://raw.githubusercontent.com/Deathwing/Deathlog/master/git_images/Hillsbrad.png|alt=octocat]]
+
+### The Hinterlands
+[[https://raw.githubusercontent.com/Deathwing/Deathlog/master/git_images/TheHinterlands.png|alt=octocat]]
+
+### Wetlands
+[[https://raw.githubusercontent.com/Deathwing/Deathlog/master/git_images/Wetlands.png|alt=octocat]]
+It is interesting to see how druids and hunters making a death run from Kalimdor affect this heatmap.  Also, low 10s making their way from Dun Morogh and failing to make it just south of Menethil Harbor.
+
+### Arathi Highlands
+[[https://raw.githubusercontent.com/Deathwing/Deathlog/master/git_images/Arathi.png|alt=octocat]]
+
+### Badlands
+[[https://raw.githubusercontent.com/Deathwing/Deathlog/master/git_images/Badlands.png|alt=octocat]]
+
+### Duskwood
+[[https://raw.githubusercontent.com/Deathwing/Deathlog/master/git_images/Duskwood.png|alt=octocat]]
+
+### Redridge Mountains
+[[https://raw.githubusercontent.com/Deathwing/Deathlog/master/git_images/Redridge.png|alt=octocat]]
+Redridge is interesting in that all of the recorded deaths are pretty well spread.  The coloration for each zone is normalized by the max number of kills within a particular place, but when they are so spread out, all locations are near the max.
+
+### Westfall
+[[https://raw.githubusercontent.com/Deathwing/Deathlog/master/git_images/Westfall.png|alt=octocat]]
+
+### Loch Modan
+[[https://raw.githubusercontent.com/Deathwing/Deathlog/master/git_images/LochModan.png|alt=octocat]]
+
+### Swamp of Sorrows
+[[https://raw.githubusercontent.com/Deathwing/Deathlog/master/git_images/SwampofSorrows.png|alt=octocat]]
+
+### Silverpine Forest
+[[https://raw.githubusercontent.com/Deathwing/Deathlog/master/git_images/Silverpine.png|alt=octocat]]
+
+### Searing Gorge
+[[https://raw.githubusercontent.com/Deathwing/Deathlog/master/git_images/SearingGorge.png|alt=octocat]]
+
+### Elwynn Forest
+[[https://raw.githubusercontent.com/Deathwing/Deathlog/master/git_images/Elwynn.png|alt=octocat]]
+Interestingly, 1/8 of all recorded deaths occur in Elwynn Forest.
+
+### Western Plaguelands
+[[https://raw.githubusercontent.com/Deathwing/Deathlog/master/git_images/WesternPlaguelands.png|alt=octocat]]
+
+### Burning Steppes
+[[https://raw.githubusercontent.com/Deathwing/Deathlog/master/git_images/BurningSteppes.png|alt=octocat]]
+
+### Eastern Plaguelands
+[[https://raw.githubusercontent.com/Deathwing/Deathlog/master/git_images/EasternPlaguelands.png|alt=octocat]]
+
+### Blasted Lands
+[[https://raw.githubusercontent.com/Deathwing/Deathlog/master/git_images/BlastedLands.png|alt=octocat]]
+
+### Dun Morogh
+[[https://raw.githubusercontent.com/Deathwing/Deathlog/master/git_images/DunMorogh.png|alt=octocat]]
+
+### Tirisfal Glades
+[[https://raw.githubusercontent.com/Deathwing/Deathlog/master/git_images/Tirisfal.png|alt=octocat]]
+
+### Deadwind Pass
+[[https://raw.githubusercontent.com/Deathwing/Deathlog/master/git_images/DeadwindPass.png|alt=octocat]]
